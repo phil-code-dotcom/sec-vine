@@ -822,3 +822,31 @@ section {
         gap: 10px;
     }
 }
+
+/* about page */
+.about-section {
+    background-color: #FFFFFF;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.about-block h3 {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+}
+
+.about-block p {
+    color: #5B6675;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
