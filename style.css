@@ -585,6 +585,7 @@ section {
     }
 }
 
+/*Assessment page*/
 /*page header - used on inner pages like assessment*/
 .page-header {
     background-color: #FFFFFF;
@@ -650,5 +651,137 @@ section {
 
     .assessment-input-row {
         flex-direction: column;
+    }
+}
+
+/* results page */
+.results-section {
+    background-color: #EEF1F6;
+}
+
+.results-top {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.score-panel {
+    background-color: #131C2E;
+    border-radius: 8px;
+    padding: 32px;
+    width: 320px;
+    flex-shrink: 0;
+}
+
+.score-panel .score-card-number,
+.score-panel .score-card-status {
+    color: inherit;
+}
+
+.results-site {
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.checks-list {
+    flex: 1;
+    background-color: #FFFFFF;
+    border: 1px solid #E4E8EE;
+    border-radius: 8px;
+    padding: 8px 24px;
+}
+
+.checks-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #E4E8EE;
+    font-size: 0.95rem;
+}
+
+.checks-list li:last-child {
+    border-bottom: none;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.tag-good {
+    background-color: #E4F7EC;
+    color: #1F8C4F;
+}
+
+.tag-warn {
+    background-color: #FCF0DC;
+    color: #B67A1E;
+}
+
+.tag-bad {
+    background-color: #FBE6E3;
+    color: #C23A2A;
+}
+
+/* priority issues */
+.priority-section {
+    background-color: #FFFFFF;
+}
+
+.issues-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.issue-card {
+    border: 1px solid #E4E8EE;
+    border-radius: 6px;
+    padding: 20px 24px;
+}
+
+.issue-card h3 {
+    font-size: 1.05rem;
+    margin-top: 10px;
+    margin-bottom: 6px;
+}
+
+.issue-card p {
+    color: #5B6675;
+    font-size: 0.95rem;
+}
+
+/* recommended actions */
+.recommended-section {
+    background-color: #EEF1F6;
+}
+
+.recommend-list {
+    margin-bottom: 32px;
+}
+
+.recommend-list li {
+    background-color: #FFFFFF;
+    border: 1px solid #E4E8EE;
+    border-left: 3px solid #2E7DE1;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+
+    .results-top {
+        flex-direction: column;
+    }
+
+    .score-panel {
+        width: 100%;
     }
 }

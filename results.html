@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment Results - SecVine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container navbar-inner">
+
+            <h1 class="logo">SecVine</h1>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="assessment.html">Security Assessment</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="assessment.html" class="btn btn-primary nav-cta">Check Your Website</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Sample Report</p>
+                <h2>Assessment Results</h2>
+                <p class="section-lead">
+                    This is an example of what a completed assessment looks like.
+                    Real scanning isn't connected yet, so the numbers below are sample data.
+                </p>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="container">
+
+                <div class="results-top">
+
+                    <div class="score-panel">
+                        <p class="score-card-label">Website</p>
+                        <p class="results-site">example.com</p>
+
+                        <p class="score-card-label" style="margin-top: 24px;">Security Score</p>
+                        <p class="score-card-number">72<span>/100</span></p>
+                        <p class="score-card-status">Needs Attention</p>
+                    </div>
+
+                    <ul class="checks-list">
+                        <li>
+                            <span>HTTPS</span>
+                            <span class="tag tag-good">Good</span>
+                        </li>
+                        <li>
+                            <span>Security Headers</span>
+                            <span class="tag tag-warn">Needs Attention</span>
+                        </li>
+                        <li>
+                            <span>Cookie Configuration</span>
+                            <span class="tag tag-warn">Needs Attention</span>
+                        </li>
+                        <li>
+                            <span>Website Configuration</span>
+                            <span class="tag tag-bad">High Risk</span>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="priority-section">
+            <div class="container">
+                <h2>Priority Issues</h2>
+                <p class="section-lead">Ordered by how much they matter, not just when they were found.</p>
+
+                <ol class="issues-list">
+                    <li class="issue-card">
+                        <span class="tag tag-bad">High Risk</span>
+                        <h3>Missing security header</h3>
+                        <p>A key response header isn't set, leaving the site more open to common attacks.</p>
+                    </li>
+                    <li class="issue-card">
+                        <span class="tag tag-warn">Medium Risk</span>
+                        <h3>Weak cookie configuration</h3>
+                        <p>Cookies are missing recommended security flags.</p>
+                    </li>
+                    <li class="issue-card">
+                        <span class="tag tag-warn">Medium Risk</span>
+                        <h3>Configuration issue</h3>
+                        <p>Part of the site's setup is exposing more than it needs to.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="recommended-section">
+            <div class="container">
+                <h2>Recommended Actions</h2>
+                <p class="section-lead">Practical next steps based on the issues above.</p>
+
+                <ul class="recommend-list">
+                    <li>Add the missing security header to your server configuration.</li>
+                    <li>Set the recommended security flags on cookies used by the site.</li>
+                    <li>Review the exposed configuration setting and restrict access to it.</li>
+                    <li>Once changes are made, run the assessment again to confirm they worked.</li>
+                </ul>
+
+                <a href="assessment.html" class="btn btn-primary">Reassess Website</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <p class="logo">SecVine</p>
+                <p>From finding vulnerabilities to fixing what matters.</p>
+            </div>
+
+            <nav class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="assessment.html">Security Assessment</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <p class="footer-copy">&copy; 2026 SecVine.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
