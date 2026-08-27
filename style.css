@@ -584,3 +584,71 @@ section {
         flex-direction: column;
     }
 }
+
+/*page header - used on inner pages like assessment*/
+.page-header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E4E8EE;
+    padding-bottom: 60px;
+}
+
+.page-header h2 {
+    font-size: 2.3rem;
+}
+
+/* assessment form */
+.assessment-section {
+    background-color: #EEF1F6;
+}
+
+.assessment-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E4E8EE;
+    border-radius: 8px;
+    padding: 32px;
+    max-width: 640px;
+}
+
+.assessment-card label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #0F1B2D;
+    margin-bottom: 10px;
+}
+
+.assessment-input-row {
+    display: flex;
+    gap: 12px;
+}
+
+.assessment-input-row input {
+    flex: 1;
+    padding: 13px 16px;
+    border: 1px solid #C7CDD6;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.assessment-input-row input:focus {
+    outline: none;
+    border-color: #2E7DE1;
+}
+
+.assessment-note {
+    margin-top: 14px;
+    font-size: 0.85rem;
+    color: #8A93A3;
+}
+
+.what-we-check {
+    background-color: #FFFFFF;
+}
+
+@media (max-width: 480px) {
+
+    .assessment-input-row {
+        flex-direction: column;
+    }
+}

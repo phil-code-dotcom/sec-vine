@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Assessment - SecVine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container navbar-inner">
+
+            <h1 class="logo">SecVine</h1>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="assessment.html">Security Assessment</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="assessment.html" class="btn btn-primary nav-cta">Check Your Website</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Security Assessment</p>
+                <h2>Check your website's security</h2>
+                <p class="section-lead">
+                    Enter your website below to start a basic security assessment.
+                    SecVine looks at common weaknesses and gives you a clear
+                    starting point.
+                </p>
+            </div>
+        </section>
+
+        <section class="assessment-section">
+            <div class="container">
+
+                <form class="assessment-card">
+                    <label for="website-url">Website URL</label>
+                    <div class="assessment-input-row">
+                        <input type="text" id="website-url" name="website-url" placeholder="https://example.com">
+                        <button type="submit" class="btn btn-primary">Scan Website</button>
+                    </div>
+                    <p class="assessment-note">This is a prototype. No real scan is performed yet.</p>
+                </form>
+
+            </div>
+        </section>
+
+        <section class="what-we-check">
+            <div class="container">
+                <h2>What we check</h2>
+                <p class="section-lead">A basic assessment looks at the areas attackers check first.</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h3>HTTPS &amp; TLS</h3>
+                        <p>Checks whether your site is properly secured and encrypted in transit.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Security Headers</h3>
+                        <p>Looks for missing or misconfigured headers that protect against common attacks.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Website Configuration</h3>
+                        <p>Flags exposed settings and basic misconfigurations attackers look for first.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Basic Exposure</h3>
+                        <p>Highlights information your site may be revealing without you realizing it.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Common Weaknesses</h3>
+                        <p>Checks for a set of well-known issues that show up on small business sites.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <p class="logo">SecVine</p>
+                <p>From finding vulnerabilities to fixing what matters.</p>
+            </div>
+
+            <nav class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="assessment.html">Security Assessment</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <p class="footer-copy">&copy; 2026 SecVine.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
