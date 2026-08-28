@@ -1,21 +1,21 @@
-# SEC VINE
+# SecVine
 
 > From finding vulnerabilities to fixing what matters.
 
-SEC VINE is a cybersecurity platform concept designed to help small businesses and technology startups understand and manage their website security.
+SecVine is a cybersecurity platform concept designed to help small businesses and technology startups understand and manage their website security.
 
 This project is the first frontend prototype of a larger cybersecurity platform that I plan to continue developing as I progress in Web2 development, cybersecurity, backend development, and eventually Web3 security.
 
 ## Live Demo
 
-[Visit SEC VINE](https://sec-vine.vercel.app/)
+[Visit SecVine](https://sec-vine.vercel.app/)
 
 
 ## Project Overview
 
 Many small businesses and startups depend on websites and digital systems but may not have the technical expertise or dedicated security personnel to regularly identify and manage security weaknesses.
 
-SEC VINE aims to bridge this gap by making website security assessment easier to understand and more actionable.
+SecVine aims to bridge this gap by making website security assessment easier to understand and more actionable.
 
 The current version focuses on the **frontend prototype** of the platform using HTML and CSS.
 
